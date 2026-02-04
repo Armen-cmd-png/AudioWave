@@ -1,65 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Headphones Shopper</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Headphones Shopper</title>
-</head>
+  <body>
+    <header>
+      <div class="burger-menu" id="burgerMenu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <h1 class="logo">Shop<span>per</span></h1>
+      <div class="search-icon">
+        <input type="search" id="search" />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
 
-<body>
-  <header>
-    <div class="burger-menu" id="burgerMenu">
-      <i class="fa-solid fa-bars"></i>
-    </div>
-    <h1 class="logo">Shop<span>per</span></h1>
-    <div class="search-icon">
-      <input type="search" id="search" />
-      <i class="fa-solid fa-magnifying-glass"></i>
-    </div>
+      <div class="cart-icon">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p data-18n="items_added">0 Items Added</p>
+      </div>
+      <div class="login-form" id="openLoginModal">
+        <a href="#" data-18n="login_sign_up"
+          ><i class="fa-solid fa-user"></i> Login or Sign Up</a
+        >
+      </div>
 
-    <div class="cart-icon">
-      <i class="fa-solid fa-bag-shopping"></i>
-      <p data-18n="items_added">0 Items Added</p>
-    </div>
-    <div class="login-form" id="openLoginModal">
-      <a href="#" data-18n="login_sign_up"><i class="fa-solid fa-user"></i> Login or Sign Up</a>
-    </div>
+      <div class="language-selector">
+        <i class="fa-solid fa-globe"></i>
+        <select id="languageSelect" class="language-select">
+          <option value="en" selected>ENG</option>
+          <option value="ru">РУС</option>
+          <option value="hy">ՀԱՅ</option>
+        </select>
+      </div>
+    </header>
 
-    <div class="language-selector">
-      <i class="fa-solid fa-globe"></i>
-      <select id="languageSelect" class="language-select">
-        <option value="en" selected>ENG</option>
-        <option value="ru">РУС</option>
-        <option value="hy">ՀԱՅ</option>
-      </select>
-    </div>
-  </header>
-
-  <nav id="navMenu">
-    <ul>
-      <li><a href="#home" data-18n="home">Home</a></li>
-      <li><a href="#features" data-18n="features">Features</a></li>
-      <li><a href="#products" data-18n="Products">Products</a></li>
-      <li><a href="#blog" data-18n="blog">Blog</a></li>
-      <li><a href="#about" data-18n="about">About</a></li>
-      <li><a href="#contact" data-18n="contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- ===== MOBILE MENU ===== -->
-  <div class="mobile-menu" id="mobileMenu">
-    <div class="mobile-menu-header">
-      <h3>Menu</h3>
-      <button class="close-menu" id="closeMenu">&times;</button>
-    </div>
-
-    <div class="mobile-nav">
+    <nav id="navMenu">
       <ul>
         <li><a href="#home" data-18n="home">Home</a></li>
         <li><a href="#features" data-18n="features">Features</a></li>
@@ -68,599 +57,740 @@
         <li><a href="#about" data-18n="about">About</a></li>
         <li><a href="#contact" data-18n="contact">Contact</a></li>
       </ul>
-    </div>
+    </nav>
 
-    <div class="mobile-actions">
-      <div class="mobile-cart" id="mobileCart">
-        <i class="fa-solid fa-bag-shopping"></i>
-        <p data-18n="items_added">0 Items Added</p>
+    <!-- ===== MOBILE MENU ===== -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-header">
+        <h3>Menu</h3>
+        <button class="close-menu" id="closeMenu">&times;</button>
       </div>
 
-      <div class="mobile-login" id="mobileLogin">
-        <i class="fa-solid fa-user"></i>
-        <p data-18n="login_sign_up">Login or Sign Up</p>
+      <div class="mobile-nav">
+        <ul>
+          <li><a href="#home" data-18n="home">Home</a></li>
+          <li><a href="#features" data-18n="features">Features</a></li>
+          <li><a href="#products" data-18n="Products">Products</a></li>
+          <li><a href="#blog" data-18n="blog">Blog</a></li>
+          <li><a href="#about" data-18n="about">About</a></li>
+          <li><a href="#contact" data-18n="contact">Contact</a></li>
+        </ul>
       </div>
 
-      <div class="mobile-language">
-        <i class="fa-solid fa-globe"></i>
-        <select id="mobileLanguageSelect" class="language-select">
-          <option value="en" selected>ENG</option>
-          <option value="ru">РУС</option>
-          <option value="hy">ՀԱՅ</option>
-        </select>
-      </div>
-    </div>
-  </div>
-
-  <!-- ===== MODALS ===== -->
-  <div class="modal" id="loginModal">
-    <div class="modal-content">
-      <span class="close-modal">&times;</span>
-
-      <div class="form-container active" id="loginForm">
-        <h2 data-18n="login_title">Login</h2>
-        <form class="loginFormElement">
-          <div class="form-group">
-            <label for="email" data-18n="email">Email</label>
-            <input type="email" id="email" placeholder="your@email.com" required />
-          </div>
-          <div class="form-group">
-            <label for="password" data-18n="password">Password</label>
-            <input type="password" id="password" placeholder="Enter password" required />
-          </div>
-          <div class="form-options">
-            <label for="remember">
-              <input type="checkbox" id="remember" />
-              <span data-18n="remember_me">Remember Me</span>
-            </label>
-            <a href="#reset-password" class="forgot-password">Forgot password?</a>
-          </div>
-          <button type="submit" class="btn-login" data-18n="login_button">
-            Login
-          </button>
-        </form>
-        <div class="form-footer">
-          <p>
-            <span data-18n="no_account">No account?</span>
-            <a href="#" class="switch-form" data-form="register" data-18n="register_link">Register</a>
-          </p>
-        </div>
-      </div>
-
-      <div class="form-container" id="registerForm">
-        <h2 data-18n="register_title">Register</h2>
-        <form id="registerFormElement">
-          <div class="form-group">
-            <label for="regName" data-18n="name">Name</label>
-            <input type="text" id="regName" placeholder="Your Name" required />
-          </div>
-          <div class="form-group">
-            <label for="regEmail" data-18n="email">Email</label>
-            <input type="email" id="regEmail" placeholder="your@email.com" required />
-          </div>
-          <div class="form-group">
-            <label for="regPassword" data-18n="password">Password</label>
-            <input type="password" id="regPassword" placeholder="At least 6 characters" required />
-          </div>
-          <div class="form-group">
-            <label for="regConfirmPassword" data-18n="confirm_password">Repeat password</label>
-            <input type="password" id="regConfirmPassword" placeholder="Repeat password" />
-          </div>
-          <div class="form-group">
-            <label class="terms">
-              <input type="checkbox" id="terms" required />
-              <span data-18n="agree_terms">I agree with<a href="/terms" class="terms-link">terms and
-                  conditions</a></span>
-            </label>
-          </div>
-          <button type="submit" class="btn-register" data-18n="register_button">
-            Register
-          </button>
-        </form>
-        <div class="form-footer">
-          <p>
-            <span data-18n="have_account">Already have an account?</span>
-            <a href="#" class="switch-form" data-form="login" data-18n="login_link">Login</a>
-          </p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==== CART MODAL ==== -->
-  <div class="modal" id="cartModal">
-    <div class="modal-content cart-modal-content">
-      <span class="close-modal cart-close">&times;</span>
-
-      <div class="cart-modal-header">
-        <h2>
-          <i class="fas fa-shopping-cart"></i>
-          <span data-18n="your_cart">Your cart</span>
-        </h2>
-      </div>
-
-      <div class="cart-items-container" id="cartItems">
-        <div class="empty-cart-message">
-          <i class="fas fa-shopping-basket"></i>
-          <p data-18n="cart_empty">Your cart is empty</p>
-        </div>
-      </div>
-
-      <div class="cart-summary">
-        <div class="cart-total">
-          <span data-18n="total">Total:</span>
-          <span class="total-price" id="cartTotalPrice">0 $</span>
-        </div>
-        <div class="cart-actions">
-          <button class="btn-checkout single-checkout-btn" data-18n="checkout">
-            Place an order
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==== HERO BANNER ==== -->
-  <div class="banner" id="home">
-    <div class="left-side">
-      <h1 data-18n="discover_products">Discover Our Latest Products</h1>
-      <p data-18n="banner_text">
-        Lorem ipsum is a placeholder text commonly used to demonstrate the
-        visual form of a product
-      </p>
-      <button data-18n="buy_now">Buy Now</button>
-    </div>
-    <div class="right-side">
-      <div class="image">
-        <img src="banner/headphone01.png" alt="Premium Headphones" />
-      </div>
-    </div>
-  </div>
-
-  <!-- ==== TOP SELLERS SLIDER ==== -->
-  <div class="sliders-container" id="products">
-    <h1 data-18n="top_sellers">Top Sellers</h1>
-
-    <div class="sliders-wrapper">
-      <!-- Slide 1 -->
-      <div class="slide">
-        <div class="slider">
-          <div class="image">
-            <img src="product/p1.webp" alt="JBL Turbo Pro 3" />
-          </div>
-          <div class="about-container">
-            <h4>JBL Turbo Pro 3</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$243</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="1" data-product-name="JBL Turbo Pro 3" data-price="243" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
+      <div class="mobile-actions">
+        <div class="mobile-cart" id="mobileCart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <p data-18n="items_added">0 Items Added</p>
         </div>
 
-        <div class="slider">
-          <div class="image">
-            <img src="product/p2.jpg" alt="AirPods Pro 3" />
-          </div>
-          <div class="about-container">
-            <h4>AirPods Pro 3</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$300</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="2" data-product-name="AirPods Pro 3" data-price="300" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
+        <div class="mobile-login" id="mobileLogin">
+          <i class="fa-solid fa-user"></i>
+          <p data-18n="login_sign_up">Login or Sign Up</p>
         </div>
 
-        <div class="slider">
-          <div class="image">
-            <img src="product/p3.jpg" alt="Beats Studio Buds" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="beats_studio_buds">Beats Studio Buds</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$155</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="3" data-product-name="Beats Studio Buds" data-price="155" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 2 -->
-      <div class="slide">
-        <div class="slider">
-          <div class="image">
-            <img src="product/p4.webp" alt="JBL Tune 670NC" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="jbl_tune_670nc">JBL Tune 670NC</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$55.60</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="4" data-product-name="JBL Tune 670NC" data-price="55.60" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-
-        <div class="slider">
-          <div class="image">
-            <img src="product/p5.webp" alt="JBL Quantum ONE" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="jbl_quantum_one">JBL Quantum ONE</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$330</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="5" data-product-name="JBL Quantum ONE" data-price="330" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-
-        <div class="slider">
-          <div class="image">
-            <img src="product/p6.webp" alt="JBL Quantum 910X Wireless" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="jbl_quantum_910x">JBL Quantum 910X Wireless</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$340.45</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="6" data-product-name="JBL Quantum 910X Wireless" data-price="340.45"
-              data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Slide 3 -->
-      <div class="slide">
-        <div class="slider">
-          <div class="image">
-            <img src="product/p7.webp" alt="RAZER KRAKEN V4" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="razer_kraken_v4">RAZER KRAKEN V4</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$210</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="7" data-product-name="RAZER KRAKEN V4" data-price="210" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-
-        <div class="slider">
-          <div class="image">
-            <img src="product/p8.webp" alt="RAZER KRAKEN KITTY V3 X" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="razer_kitty_v3">RAZER KRAKEN KITTY V3 X</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$125.30</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="8" data-product-name="RAZER KRAKEN KITTY V3 X" data-price="125.30"
-              data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
-        </div>
-
-        <div class="slider">
-          <div class="image">
-            <img src="product/p9.webp" alt="Hesh® ANC" />
-          </div>
-          <div class="about-container">
-            <h4 data-18n="hesh_anc">Hesh® ANC</h4>
-            <div class="stars">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <div class="price">
-              <span>$100</span>
-            </div>
-          </div>
-          <div class="add-to-cart">
-            <button data-product-id="9" data-product-name="Hesh® ANC" data-price="100" data-18n="add_to_cart">
-              Add to cart
-            </button>
-          </div>
+        <div class="mobile-language">
+          <i class="fa-solid fa-globe"></i>
+          <select id="mobileLanguageSelect" class="language-select">
+            <option value="en" selected>ENG</option>
+            <option value="ru">РУС</option>
+            <option value="hy">ՀԱՅ</option>
+          </select>
         </div>
       </div>
     </div>
 
-    <!-- Slider Controls -->
-    <div class="slider-controls">
-      <button class="prev-slide" aria-label="Previous slide">
-        <i class="fas fa-chevron-left"></i>
-      </button>
-      <div class="slider-dots">
-        <span class="dot active" data-slide="0"></span>
-        <span class="dot" data-slide="1"></span>
-        <span class="dot" data-slide="2"></span>
-      </div>
-      <button class="next-slide" aria-label="Next slide">
-        <i class="fas fa-chevron-right"></i>
-      </button>
-    </div>
-  </div>
+    <!-- ===== MODALS ===== -->
+    <div class="modal" id="loginModal">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
 
-  <!-- ==== FEATURES SECTION ==== -->
-  <section class="features" id="features">
-    <div class="container">
-      <h2 data-18n="why_choose_us">Why Choose Us</h2>
-      <div class="features-grid">
-        <div class="feature">
-          <i class="fas fa-shipping-fast"></i>
-          <h3 data-18n="free_shipping">Free Shipping</h3>
-          <p data-18n="free_shipping_desc">
-            Free worldwide shipping on all orders
-          </p>
-        </div>
-        <div class="feature">
-          <i class="fas fa-shield-alt"></i>
-          <h3 data-18n="warranty">2-Year Warranty</h3>
-          <p data-18n="warranty_desc">Every product comes with warranty</p>
-        </div>
-        <div class="feature">
-          <i class="fas fa-headphones-alt"></i>
-          <h3 data-18n="support">Support 24/7</h3>
-          <p data-18n="support_desc">Round-the-clock customer support</p>
-        </div>
-        <div class="feature">
-          <i class="fas fa-undo"></i>
-          <h3 data-18n="return_policy">30-Day Return</h3>
-          <p data-18n="return_desc">Easy return policy within 30 days</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- ==== ABOUT SECTION ==== -->
-  <section class="about" id="about">
-    <div class="container">
-      <h2 data-18n="about_us">About Us</h2>
-      <div class="about-content">
-        <div class="about-text">
-          <p data-18n="about_desc">
-            We are passionate about providing the best audio experience. Our
-            mission is to deliver premium quality headphones with exceptional
-            customer service.
-          </p>
-          <p data-18n="about_desc_2">
-            With years of experience in the audio industry, we carefully
-            select each product to ensure it meets our high standards of
-            quality and performance.
-          </p>
-          <button data-18n="learn_more_about">Learn More About Us</button>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ==== NEWSLETTER SECTION ==== -->
-  <section class="newsletter">
-    <div class="container">
-      <h2 data-18n="stay_updated">Stay Updated</h2>
-      <p data-18n="subscribe_text">
-        Subscribe to get special offers and news
-      </p>
-      <form class="subscribe-form">
-        <input type="email" placeholder="Your email" required data-18n="email_placeholder" />
-        <button type="submit" data-18n="subscribe">Subscribe</button>
-      </form>
-    </div>
-  </section>
-
-  <!-- ==== CONTACT SECTION ==== -->
-  <section class="contact" id="contact">
-    <div class="container">
-      <h2 data-18n="contact_us">Contact Us</h2>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <h3 data-18n="address">Address</h3>
-              <p data-18n="full_address">123 Street, Yerevan, Armenia</p>
+        <div class="form-container active" id="loginForm">
+          <h2 data-18n="login_title">Login</h2>
+          <form class="loginFormElement">
+            <div class="form-group">
+              <label for="email" data-18n="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="your@email.com"
+                required
+              />
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <div>
-              <h3 data-18n="phone">Phone</h3>
-              <p>+374 10 123456</p>
+            <div class="form-group">
+              <label for="password" data-18n="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                placeholder="Enter password"
+                required
+              />
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <div>
-              <h3 data-18n="email">Email</h3>
-              <p>info@shopper.am</p>
+            <div class="form-options">
+              <label for="remember">
+                <input type="checkbox" id="remember" />
+                <span data-18n="remember_me">Remember Me</span>
+              </label>
+              <a href="#reset-password" class="forgot-password"
+                >Forgot password?</a
+              >
             </div>
-          </div>
-        </div>
-        <div class="contact-form">
-          <form>
-            <input type="text" placeholder="Name" required data-18n="name_placeholder" />
-            <input type="email" placeholder="Email" required data-18n="email_placeholder" />
-            <textarea placeholder="Message" rows="4" data-18n="message_placeholder"></textarea>
-            <button type="submit" data-18n="send_message">
-              Send Message
+            <button type="submit" class="btn-login" data-18n="login_button">
+              Login
             </button>
           </form>
+          <div class="form-footer">
+            <p>
+              <span data-18n="no_account">No account?</span>
+              <a
+                href="#"
+                class="switch-form"
+                data-form="register"
+                data-18n="register_link"
+                >Register</a
+              >
+            </p>
+          </div>
+        </div>
+
+        <div class="form-container" id="registerForm">
+          <h2 data-18n="register_title">Register</h2>
+          <form id="registerFormElement">
+            <div class="form-group">
+              <label for="regName" data-18n="name">Name</label>
+              <input
+                type="text"
+                id="regName"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="regEmail" data-18n="email">Email</label>
+              <input
+                type="email"
+                id="regEmail"
+                placeholder="your@email.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="regPassword" data-18n="password">Password</label>
+              <input
+                type="password"
+                id="regPassword"
+                placeholder="At least 6 characters"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="regConfirmPassword" data-18n="confirm_password"
+                >Repeat password</label
+              >
+              <input
+                type="password"
+                id="regConfirmPassword"
+                placeholder="Repeat password"
+              />
+            </div>
+            <div class="form-group">
+              <label class="terms">
+                <input type="checkbox" id="terms" required />
+                <span data-18n="agree_terms"
+                  >I agree with<a href="/terms" class="terms-link"
+                    >terms and conditions</a
+                  ></span
+                >
+              </label>
+            </div>
+            <button
+              type="submit"
+              class="btn-register"
+              data-18n="register_button"
+            >
+              Register
+            </button>
+          </form>
+          <div class="form-footer">
+            <p>
+              <span data-18n="have_account">Already have an account?</span>
+              <a
+                href="#"
+                class="switch-form"
+                data-form="login"
+                data-18n="login_link"
+                >Login</a
+              >
+            </p>
+          </div>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- ==== FOOTER ==== -->
-  <footer>
-    <div class="footer-content">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h3 class="footer-logo">Shop<span>per</span></h3>
-          <p data-18n="footer_description">
-            Best headphones shop with premium quality products and excellent
-            service.
-          </p>
-          <div class="social-links">
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    <!-- ==== CART MODAL ==== -->
+    <div class="modal" id="cartModal">
+      <div class="modal-content cart-modal-content">
+        <span class="close-modal cart-close">&times;</span>
+
+        <div class="cart-modal-header">
+          <h2>
+            <i class="fas fa-shopping-cart"></i>
+            <span data-18n="your_cart">Your cart</span>
+          </h2>
+        </div>
+
+        <div class="cart-items-container" id="cartItems">
+          <div class="empty-cart-message">
+            <i class="fas fa-shopping-basket"></i>
+            <p data-18n="cart_empty">Your cart is empty</p>
           </div>
         </div>
 
-        <div class="footer-col">
-          <h4 data-18n="quick_links">Quick Links</h4>
-          <ul>
-            <li><a href="#home" data-18n="home">Home</a></li>
-            <li><a href="#features" data-18n="features">Features</a></li>
-            <li><a href="#products" data-18n="Products">Products</a></li>
-            <li><a href="#about" data-18n="about">About</a></li>
-            <li><a href="#contact" data-18n="contact">Contact</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4 data-18n="categories">Categories</h4>
-          <ul>
-            <li>
-              <a href="#" data-18n="wireless_headphones">Wireless Headphones</a>
-            </li>
-            <li>
-              <a href="#" data-18n="gaming_headphones">Gaming Headphones</a>
-            </li>
-            <li>
-              <a href="#" data-18n="noise_cancelling">Noise Cancelling</a>
-            </li>
-            <li>
-              <a href="#" data-18n="sports_earphones">Sports Earphones</a>
-            </li>
-            <li><a href="#" data-18n="accessories">Accessories</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4 data-18n="contact_info">Contact Info</h4>
-          <div class="contact-info">
-            <p>
-              <i class="fas fa-map-marker-alt"></i>
-              <span data-18n="address">123 Street, Yerevan, Armenia</span>
-            </p>
-            <p><i class="fas fa-phone"></i> <span>+374 10 123456</span></p>
-            <p>
-              <i class="fas fa-envelope"></i> <span>info@shopper.am</span>
-            </p>
+        <div class="cart-summary">
+          <div class="cart-total">
+            <span data-18n="total">Total:</span>
+            <span class="total-price" id="cartTotalPrice">0 $</span>
+          </div>
+          <div class="cart-actions">
+            <button
+              class="btn-checkout single-checkout-btn"
+              data-18n="checkout"
+            >
+              Place an order
+            </button>
           </div>
         </div>
       </div>
+    </div>
 
-      <div class="footer-bottom">
-        <p>
-          &copy; 2024 Shopper.
-          <span data-18n="all_rights_reserved">All rights reserved.</span>
+    <!-- ==== HERO BANNER ==== -->
+    <div class="banner" id="home">
+      <div class="left-side">
+        <h1 data-18n="discover_products">Discover Our Latest Products</h1>
+        <p data-18n="banner_text">
+          Lorem ipsum is a placeholder text commonly used to demonstrate the
+          visual form of a product
         </p>
-        <div class="footer-links">
-          <a href="#" data-18n="privacy_policy">Privacy Policy</a>
-          <span class="separator">|</span>
-          <a href="#" data-18n="terms_conditions">Terms & Conditions</a>
+        <button data-18n="buy_now">Buy Now</button>
+      </div>
+      <div class="right-side">
+        <div class="image">
+          <img src="banner/headphone01.png" alt="Premium Headphones" />
         </div>
       </div>
     </div>
-  </footer>
 
-  <!-- ==== BACK TO TOP BUTTON ==== -->
-  <button class="back-to-top" id="backToTop" aria-label="Back to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
+    <!-- ==== TOP SELLERS SLIDER ==== -->
+    <div class="sliders-container" id="products">
+      <h1 data-18n="top_sellers">Top Sellers</h1>
 
-  <script src="script.js"></script>
-</body>
+      <div class="sliders-wrapper">
+        <!-- Slide 1 -->
+        <div class="slide">
+          <div class="slider">
+            <div class="image">
+              <img src="product/p1.webp" alt="JBL Turbo Pro 3" />
+            </div>
+            <div class="about-container">
+              <h4>JBL Turbo Pro 3</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$243</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="1"
+                data-product-name="JBL Turbo Pro 3"
+                data-price="243"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
 
+          <div class="slider">
+            <div class="image">
+              <img src="product/p2.jpg" alt="AirPods Pro 3" />
+            </div>
+            <div class="about-container">
+              <h4>AirPods Pro 3</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$300</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="2"
+                data-product-name="AirPods Pro 3"
+                data-price="300"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="image">
+              <img src="product/p3.jpg" alt="Beats Studio Buds" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="beats_studio_buds">Beats Studio Buds</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$155</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="3"
+                data-product-name="Beats Studio Buds"
+                data-price="155"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide">
+          <div class="slider">
+            <div class="image">
+              <img src="product/p4.webp" alt="JBL Tune 670NC" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="jbl_tune_670nc">JBL Tune 670NC</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$55.60</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="4"
+                data-product-name="JBL Tune 670NC"
+                data-price="55.60"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="image">
+              <img src="product/p5.webp" alt="JBL Quantum ONE" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="jbl_quantum_one">JBL Quantum ONE</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$330</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="5"
+                data-product-name="JBL Quantum ONE"
+                data-price="330"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="image">
+              <img src="product/p6.webp" alt="JBL Quantum 910X Wireless" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="jbl_quantum_910x">JBL Quantum 910X Wireless</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$340.45</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="6"
+                data-product-name="JBL Quantum 910X Wireless"
+                data-price="340.45"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide">
+          <div class="slider">
+            <div class="image">
+              <img src="product/p7.webp" alt="RAZER KRAKEN V4" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="razer_kraken_v4">RAZER KRAKEN V4</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$210</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="7"
+                data-product-name="RAZER KRAKEN V4"
+                data-price="210"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="image">
+              <img src="product/p8.webp" alt="RAZER KRAKEN KITTY V3 X" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="razer_kitty_v3">RAZER KRAKEN KITTY V3 X</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$125.30</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="8"
+                data-product-name="RAZER KRAKEN KITTY V3 X"
+                data-price="125.30"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+
+          <div class="slider">
+            <div class="image">
+              <img src="product/p9.webp" alt="Hesh® ANC" />
+            </div>
+            <div class="about-container">
+              <h4 data-18n="hesh_anc">Hesh® ANC</h4>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <div class="price">
+                <span>$100</span>
+              </div>
+            </div>
+            <div class="add-to-cart">
+              <button
+                data-product-id="9"
+                data-product-name="Hesh® ANC"
+                data-price="100"
+                data-18n="add_to_cart"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Controls -->
+      <div class="slider-controls">
+        <button class="prev-slide" aria-label="Previous slide">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="slider-dots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+        <button class="next-slide" aria-label="Next slide">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ==== FEATURES SECTION ==== -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 data-18n="why_choose_us">Why Choose Us</h2>
+        <div class="features-grid">
+          <div class="feature">
+            <i class="fas fa-shipping-fast"></i>
+            <h3 data-18n="free_shipping">Free Shipping</h3>
+            <p data-18n="free_shipping_desc">
+              Free worldwide shipping on all orders
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-shield-alt"></i>
+            <h3 data-18n="warranty">2-Year Warranty</h3>
+            <p data-18n="warranty_desc">Every product comes with warranty</p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-headphones-alt"></i>
+            <h3 data-18n="support">Support 24/7</h3>
+            <p data-18n="support_desc">Round-the-clock customer support</p>
+          </div>
+          <div class="feature">
+            <i class="fas fa-undo"></i>
+            <h3 data-18n="return_policy">30-Day Return</h3>
+            <p data-18n="return_desc">Easy return policy within 30 days</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== ABOUT SECTION ==== -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 data-18n="about_us">About Us</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <p data-18n="about_desc">
+              We are passionate about providing the best audio experience. Our
+              mission is to deliver premium quality headphones with exceptional
+              customer service.
+            </p>
+            <p data-18n="about_desc_2">
+              With years of experience in the audio industry, we carefully
+              select each product to ensure it meets our high standards of
+              quality and performance.
+            </p>
+            <button data-18n="learn_more_about">Learn More About Us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== NEWSLETTER SECTION ==== -->
+    <section class="newsletter">
+      <div class="container">
+        <h2 data-18n="stay_updated">Stay Updated</h2>
+        <p data-18n="subscribe_text">
+          Subscribe to get special offers and news
+        </p>
+        <form class="subscribe-form">
+          <input
+            type="email"
+            placeholder="Your email"
+            required
+            data-18n="email_placeholder"
+          />
+          <button type="submit" data-18n="subscribe">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ==== CONTACT SECTION ==== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 data-18n="contact_us">Contact Us</h2>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h3 data-18n="address">Address</h3>
+                <p data-18n="full_address">123 Street, Yerevan, Armenia</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h3 data-18n="phone">Phone</h3>
+                <p>+374 10 123456</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h3 data-18n="email">Email</h3>
+                <p>info@shopper.am</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form>
+              <input
+                type="text"
+                placeholder="Name"
+                required
+                data-18n="name_placeholder"
+              />
+              <input
+                type="email"
+                placeholder="Email"
+                required
+                data-18n="email_placeholder"
+              />
+              <textarea
+                placeholder="Message"
+                rows="4"
+                data-18n="message_placeholder"
+              ></textarea>
+              <button type="submit" data-18n="send_message">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==== FOOTER ==== -->
+    <footer>
+      <div class="footer-content">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3 class="footer-logo">Shop<span>per</span></h3>
+            <p data-18n="footer_description">
+              Best headphones shop with premium quality products and excellent
+              service.
+            </p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="YouTube"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-18n="quick_links">Quick Links</h4>
+            <ul>
+              <li><a href="#home" data-18n="home">Home</a></li>
+              <li><a href="#features" data-18n="features">Features</a></li>
+              <li><a href="#products" data-18n="Products">Products</a></li>
+              <li><a href="#about" data-18n="about">About</a></li>
+              <li><a href="#contact" data-18n="contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-18n="categories">Categories</h4>
+            <ul>
+              <li>
+                <a href="#" data-18n="wireless_headphones"
+                  >Wireless Headphones</a
+                >
+              </li>
+              <li>
+                <a href="#" data-18n="gaming_headphones">Gaming Headphones</a>
+              </li>
+              <li>
+                <a href="#" data-18n="noise_cancelling">Noise Cancelling</a>
+              </li>
+              <li>
+                <a href="#" data-18n="sports_earphones">Sports Earphones</a>
+              </li>
+              <li><a href="#" data-18n="accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 data-18n="contact_info">Contact Info</h4>
+            <div class="contact-info">
+              <p>
+                <i class="fas fa-map-marker-alt"></i>
+                <span data-18n="address">123 Street, Yerevan, Armenia</span>
+              </p>
+              <p><i class="fas fa-phone"></i> <span>+374 10 123456</span></p>
+              <p>
+                <i class="fas fa-envelope"></i> <span>info@shopper.am</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2024 Shopper.
+            <span data-18n="all_rights_reserved">All rights reserved.</span>
+          </p>
+          <div class="footer-links">
+            <a href="#" data-18n="privacy_policy">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a href="#" data-18n="terms_conditions">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==== BACK TO TOP BUTTON ==== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
 </html>
